@@ -1,0 +1,17 @@
+/.vs/
+/.idea/
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Builds/
+*.sln
+*.slnx
+*.VC.db
+*.opendb
+*.xcodeproj
+*.xcworkspace
+*.user
+*.log
+Thumbs.db
+.DS_Store

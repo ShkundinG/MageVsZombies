@@ -1,0 +1,12 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "Mage vs Zombies",
+  "Plugins": [
+    { "Name": "AndroidFileServer", "Enabled": false }
+  ],
+  "Modules": [
+    { "Name": "MageVsZombies", "Type": "Runtime", "LoadingPhase": "Default" }
+  ]
+}
